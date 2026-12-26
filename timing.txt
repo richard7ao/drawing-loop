@@ -1,0 +1,16 @@
+# How long each picture stays, in frames, 30 to the second. 168 pictures, 1397 frames, 46.6 seconds.
+# Measured on @lilliakaeruyo's reel, https://www.instagram.com/reel/Dfpekmjuo-8/, which is cut to an edit of "Lost Kitten" by Metric.
+# Change a number and that picture stays longer. Lines that start with # are left out.
+ 5  6  7  6  5  6  6  7  6  5  6  6  3
+ 3  4  2  4  2  3  4  2  4  2  3  3  3
+ 3  3  3  3  3  3  3 17 50 57 54 42 12
+12 12 12 57 12 12 12 15 32 24 12 12 12
+12  3  3  3  3  3  3  9  3  3  3  3  3
+ 3 12  3  3  3  3  3  3  9  3  3  3  3
+ 3  3  9  3  3  3  3  3  3  3  3  3  4
+ 2  4  2  4  3  2  4  2  4  3  2  3  6
+ 6  7  6  6  5  6  7  6  6  5  6  6  6
+ 6  7  6  6  5  6  7  6  6  5  6  6  6
+ 6  7  6  6  9  6  7  6  6  5  6  6 10
+ 9  8  9 10  9  9  8  9 10  9  9  8 12
+12 12 12 12 12 12 12 12 12 30 30 71
